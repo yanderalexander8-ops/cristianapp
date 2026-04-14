@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ProyectoIMC/1.0.0": {
+        "runtime": {
+          "ProyectoIMC.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProyectoIMC/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
